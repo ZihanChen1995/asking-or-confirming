@@ -1,0 +1,3 @@
+numpy
+# scipy is needed only for scoring.fit_correction (the correction with four numbers).
+scipy

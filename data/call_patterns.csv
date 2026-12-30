@@ -1,0 +1,9 @@
+population,n_questions_in_call,n_calls,all_clicked,none_clicked,mixed
+developers,2,1207,846,163,198
+developers,3,451,311,51,89
+developers,4,248,141,24,83
+general_users,2,935,529,314,92
+general_users,3,1011,546,282,183
+general_users,4,847,421,233,193
+general_users,5,37,17,9,11
+general_users,6,31,12,2,17
