@@ -4,11 +4,12 @@
 
 <sup>1</sup> Stevens Institute of Technology &nbsp;·&nbsp; <sup>2</sup> Columbia University &nbsp;·&nbsp; <sup>3</sup> University of Massachusetts Boston
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.49042-b31b1b.svg)](https://arxiv.org/abs/2612.49042)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](#license)
 ![Needs](https://img.shields.io/badge/needs-numpy%20%7C%20scipy-green.svg)
 
-**Answer rates:** [data/](data/) &nbsp;|&nbsp;
+**Paper:** <https://arxiv.org/abs/2612.49042> &nbsp;|&nbsp; **Answer rates:** [data/](data/) &nbsp;|&nbsp;
 **Start:** [two minutes, no model needed](#quick-start-two-minutes-no-model-needed)
 
 > **When an AI agent stops to ask a multiple-choice question, people often leave the menu.**
@@ -177,10 +178,12 @@ assigned by a language model under a written codebook ([codebooks/](codebooks/))
 If you use this code or these tables, please cite:
 
 ```bibtex
-@misc{chen2026asking,
-  title  = {Asking or Confirming? How People and Simulated Users Answer {AI} Agents' Clarifying Questions},
-  author = {Chen, Zihan and Zhu, Di and Li, Zixuan and Zheng, Lei Nico},
-  year   = {2026}
+@article{chen2026asking,
+  title   = {Asking or Confirming? How People and Simulated Users Answer {AI} Agents' Clarifying Questions},
+  author  = {Chen, Zihan and Zhu, Di and Li, Zixuan and Zheng, Lei Nico},
+  journal = {arXiv preprint arXiv:2612.49042},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.49042}
 }
 ```
 
